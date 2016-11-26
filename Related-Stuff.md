@@ -8,6 +8,7 @@
 * https://github.com/rdp/sensible-cinema
 * https://github.com/entrity/moviesoap
 * https://code.google.com/archive/p/movie-content-editor/ (Looks very promising)
+* https://github.com/janchor/FilterContent
 
 # Issues
 * [cue times of movies played with VLC](https://forum.videolan.org/viewtopic.php?f=2&t=81879)
